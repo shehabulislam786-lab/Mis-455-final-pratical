@@ -1,0 +1,15 @@
+body {
+    background: #f4f4f4;
+}
+
+.card-img-top {
+    height: 240px;
+    object-fit: cover;
+}
+
+.instruction {
+    max-height: 150px;
+    overflow-y: auto;
+    font-size: 14px;
+    white-space: pre-line;
+}
